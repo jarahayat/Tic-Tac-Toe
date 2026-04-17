@@ -1,0 +1,73 @@
+/* .main-div div{
+    height: 100px;
+    width: 100px;
+    border: 1px solid #291a00;
+    background-color: cadetblue;
+    border-radius: 4px;
+    margin: 3px;
+}
+.main-div{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: center;
+    margin-top: 80px;
+    border: none;
+}
+*{
+    background-color: #c28e8e;
+}
+.main-div div{
+    color: lightcoral;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 20px;
+}
+h2{
+    margin-top: 40px;
+    color: rgba(19,18,19);
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+}
+#Reset-Button{
+    padding: 0px 30px;
+    background-color: #393e46;
+    color: #eeeeee;
+    font-size: larger;
+    justify-content: center;
+    margin-left: 470px;
+    margin-top: 30px;
+}
+p{
+    color: rgba(255,0,0);
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+} */
+
+
+body{
+    text-align: center;
+    background-color: pink;
+}
+.main-div{
+    display: grid;
+    grid-template-columns: repeat(3,80px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.box{
+    width: 80px;
+    height: 80px;
+    background-color: lightblue;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+#Reset-Button{
+    margin-top: 20px;
+    padding: 10px 20px;
+}
